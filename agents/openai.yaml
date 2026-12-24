@@ -1,0 +1,4 @@
+interface:
+  display_name: "Event Hire | Product Imagery"
+  short_description: "Direct and review eight-frame Warm Editorial galleries"
+  default_prompt: "Use $sehc-product-imagery to map the verified references for this hire item to eight 4:5 shots, identifying any evidence gaps before generation."

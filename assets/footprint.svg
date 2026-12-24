@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative marquee footprint, 8 m wide by 6 m long</title>
+  <desc id="desc">A fictional dimension layer on black. Front at bottom. No height, posts, clearance or engineering data.</desc>
+  <rect width="480" height="600" fill="#101010"/>
+  <g font-family="Arial, sans-serif" fill="#fff">
+    <text x="32" y="50" font-size="15" letter-spacing="2">08 / DIMENSION STUDY</text>
+    <text x="32" y="90" font-size="26">Marquee footprint</text>
+    <!-- Standalone demonstration only. 40 viewBox units per metre.
+         W=8000 mm, L=6000 mm. Rebuild positions AND text from data for production. -->
+    <g fill="none" stroke="#fff" stroke-width="2">
+      <rect x="52" y="212" width="320" height="240"/>
+      <path stroke-width="1" d="M52 202V158 M372 202V158 M382 212H423 M382 452H423"/>
+      <path d="M52 172H372 M409 212V452"/>
+    </g>
+    <circle cx="52" cy="172" r="4"/><circle cx="372" cy="172" r="4"/>
+    <circle cx="409" cy="212" r="4"/><circle cx="409" cy="452" r="4"/>
+    <g text-anchor="middle" font-size="20">
+      <text x="212" y="153">W · 8 m</text>
+      <text transform="translate(439 332) rotate(-90)">L · 6 m</text>
+      <text x="212" y="482" font-size="14" letter-spacing="3">FRONT</text>
+    </g>
+    <path stroke="#777" d="M32 518H448"/>
+    <text x="32" y="553" font-size="16">Example only · Width × Length</text>
+    <text x="32" y="577" font-size="14" fill="#ccc">No clearance or installation details shown.</text>
+  </g>
+</svg>
